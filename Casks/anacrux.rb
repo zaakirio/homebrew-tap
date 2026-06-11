@@ -1,6 +1,6 @@
 cask "anacrux" do
   version "0.2.0"
-  sha256 "SHA256_OF_DMG" # replaced per release: shasum -a 256 dist/Anacrux-<version>.dmg
+  sha256 "b60e4997d3cf10084154b000bb59bff392232146e13aa70289833a1f16dfb1c6" # shasum -a 256 dist/Anacrux-<version>.dmg
 
   url "https://github.com/zaakirio/Anacrux/releases/download/v#{version}/Anacrux-#{version}.dmg"
   name "Anacrux"
